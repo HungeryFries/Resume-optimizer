@@ -1,0 +1,354 @@
+{
+  "contact": {
+    "name": "Brayden Tang",
+    "email": "Braydentang2016@gmail.com",
+    "phone": "778-681-5158",
+    "linkedin": "https://www.linkedin.com/in/brayden-tang-09b759295/"
+  },
+  "education": [
+    {
+      "id": "483daecb-18ed-4808-9380-cbaefd5cefa0",
+      "school": "University of Alberta",
+      "degree": "Electrical Engineering, BSc Co-op",
+      "dates": "Class of 2029",
+      "details": "Dean’s List (2024/25); GPA: 3.80. Highest grade in Engineering Physics 131 of 200+ students."
+    }
+  ],
+  "skills": [
+    "Computer vision",
+    "PCB design",
+    "CAD modeling",
+    "3D printing",
+    "Soldering",
+    "KiCAD",
+    "AutoCAD",
+    "Fusion360",
+    "Microsoft Office 365",
+    "Python",
+    "C",
+    "C++",
+    "Microsoft Excel 360",
+    "Github",
+    "Embedded systems",
+    "Raspberry Pi",
+    "Arduino",
+    "WHMIS",
+    "First Aid",
+    "Matplotlib",
+    "MATLAB",
+    "Microsoft Excel",
+    "Altium",
+    "LTSpice",
+    "Autodesk Fusion",
+    "SolidWorks",
+    "Numpy",
+    "Pandas",
+    "Inventor",
+    "Autodesk Vault",
+    "CPR-C",
+    "Standard First Aid and AED",
+    "WHMIS and Laboratory Safety",
+    "File Processing and Automation",
+    "Word",
+    "PowerPoint",
+    "Autodesk Inventor",
+    "File Processing",
+    "Automation",
+    "Altium Designer",
+    "CircuitLab",
+    "Git/GitHub",
+    "Breadboarding",
+    "Electrical Component Troubleshooting",
+    "Laboratory Safety",
+    "3D modeling",
+    "2D drafting",
+    "LTSpice/CircuitLab",
+    "C & C++",
+    "Microsoft Visio",
+    "Scripting",
+    "Application Optimization",
+    "Troubleshooting",
+    "Chemical Safety (WHMIS)",
+    "Autodesk"
+  ],
+  "projects": [
+    {
+      "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "name": "UAARG Drone Imaging System",
+      "description": "Developed a Raspberry Pi based image processing pipeline for drone imagery.",
+      "skills": [
+        "Python",
+        "OpenCV",
+        "Computer Vision",
+        "Raspberry Pi"
+      ],
+      "dates": "",
+      "source": "manual"
+    },
+    {
+      "id": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+      "name": "AeroDesign UAV",
+      "description": "Designed and tested electrical systems for a UAV platform.",
+      "skills": [
+        "LTSpice",
+        "MATLAB",
+        "Soldering",
+        "Power Electronics"
+      ],
+      "dates": "",
+      "source": "manual"
+    },
+    {
+      "id": "e1a385db-c19c-47fc-b461-2e803c9a718c",
+      "name": "UAARG (UAlberta Aerial Robotics Group)",
+      "description": "Designed and implemented computer vision algorithms for UAV object detection, developed an image geolocation system, and created a MATLAB Differential Equation Algorithm for takeoff calculations.",
+      "skills": [
+        "Python",
+        "C++",
+        "MATLAB",
+        "Pandas",
+        "NumPy",
+        "Raspberry Pi",
+        "Computer Vision",
+        "Electronics",
+        "Software Integration",
+        "Flight subsystems",
+        "Microsoft Excel",
+        "GitHub"
+      ],
+      "dates": "October 2024 – Current",
+      "source": "Brayden UAlberta Resume.pdf"
+    },
+    {
+      "id": "22e0f99a-1790-40dc-8d3e-84a075743b86",
+      "name": "C++ Based Chatbot",
+      "description": "Designed and implemented a rule-based chatbot using header and text files to manage responses and parse user input.",
+      "skills": [
+        "C++",
+        "Microsoft Visio"
+      ],
+      "dates": "2024",
+      "source": "Brayden UAlberta Resume.pdf"
+    },
+    {
+      "id": "99787ab0-ad6a-43f8-8aac-d476965a6dff",
+      "name": "CAD Drafting Competitions",
+      "description": "Designed 3D mechanical models and 2D engineering drawings; produced dimensioned components and schematics following CADD and ASME standards; achieved 1st place in Fraser Valley (2023, 2024) and 3rd place in British Columbia in Skills Canada.",
+      "skills": [
+        "AutoCAD",
+        "Autodesk Inventor",
+        "SolidWorks",
+        "Inventor",
+        "Fusion360",
+        "Fusion 360"
+      ],
+      "dates": "October 2022-June 2024",
+      "source": "Brayden UAlberta Resume.pdf"
+    },
+    {
+      "id": "d2efbb24-f738-491a-9512-1695007db846",
+      "name": "UAARG – Aerial Robotics (Imaging & CV Engineer)",
+      "description": "Developed real-time computer vision algorithms for UAV target detection, built an image-based geolocation pipeline, performed camera calibration, and deployed perception software.",
+      "skills": [
+        "Python",
+        "C++",
+        "OpenCV",
+        "NumPy"
+      ],
+      "dates": "Dec. 2024 – Sept. 2025",
+      "source": "Brayden_s_Resume_Code.pdf"
+    },
+    {
+      "id": "43ac2603-be8e-4136-9e53-0987b1776bcf",
+      "name": "AeroDesign – Electrical Team Member",
+      "description": "Designed and analyzed electrical subsystems supporting RC aircraft propulsion and avionics systems; performed circuit and power simulations; developed MATLAB ODE solver for aircraft performance; collaborated with mechanical and aerodynamics teams.",
+      "skills": [
+        "LTSpice",
+        "MATLAB",
+        "Soldering",
+        "Wiring"
+      ],
+      "dates": "Sept. 2025 – Present",
+      "source": "Brayden_s_Resume_Code.pdf"
+    },
+    {
+      "id": "ab38772b-23c9-4324-9a8a-6379e87cdc63",
+      "name": "C++ Keyword-Based Chatbot",
+      "description": "Designed and implemented a rule-based chatbot using header and text files for keyword-based response generation.",
+      "skills": [
+        "C++",
+        "File I/O",
+        "String Parsing"
+      ],
+      "dates": "2024",
+      "source": "Brayden_s_Resume_Code.pdf"
+    },
+    {
+      "id": "b85f2db1-80b7-467b-bc8e-914b503dc5f3",
+      "name": "Professor’s Research Assistant",
+      "description": "Designed and optimized pre-existing batteries and reconfigured cell and pack designs; ran IEEE interoperability tests; processed and analyzed test output data to evaluate system performance.",
+      "skills": [
+        "Python",
+        "MATLAB",
+        "Microsoft Excel",
+        "Solidworks"
+      ],
+      "dates": "Sept. 2025 – Present",
+      "source": "Coding_ResumeV2.pdf"
+    },
+    {
+      "id": "609e021e-06be-43d5-b784-9afc27a09740",
+      "name": "UAARG – Coding Team Member",
+      "description": "Developed algorithms for aerial image processing and object detection; built data pipelines linking drone image datasets with GPS telemetry; supported automated image sorting and database organization.",
+      "skills": [
+        "Python",
+        "C++",
+        "Computer Vision"
+      ],
+      "dates": "Dec. 2024 – Sept. 2025",
+      "source": "Coding_ResumeV2.pdf"
+    },
+    {
+      "id": "1941d02f-3d96-45e4-90b0-cd8cf73ce3ce",
+      "name": "Aero Design Team Electrical Member",
+      "description": "Simulated electronic power distribution and ESC-battery interactions, designed electrical subsystems, diagnosed flight controller issues, and created a MATLAB algorithm for takeoff distance.",
+      "skills": [
+        "Electrical power systems",
+        "Motor selection",
+        "Excel",
+        "MATLAB",
+        "LTSpice",
+        "Altium"
+      ],
+      "dates": "2024 - Current",
+      "source": "Electrical Engineering Resume.pdf"
+    },
+    {
+      "id": "b9352544-712c-4a56-8358-51de39cd093a",
+      "name": "Engineering Design Competitions",
+      "description": "Participated in design competitions, presenting proposals and creating 3D assemblies and 2D drawings. Awarded 1st place twice in regional-level competitions and 3rd place in the BC Regional Skills Canada Mechanical CAD Competition.",
+      "skills": [
+        "Microsoft PowerPoint",
+        "AutoCAD",
+        "Autodesk Inventor",
+        "SolidWorks"
+      ],
+      "dates": "October 2022-June 2024",
+      "source": "Project Managment Resume.pdf"
+    },
+    {
+      "id": "90f00393-b262-4211-b1d2-dc9efb22e658",
+      "name": "Residential Electrical Work",
+      "description": "Installed and rewired light switches, outlets, and lighting circuits; ensured proper grounding and safe wiring practices; troubleshot electrical issues.",
+      "skills": [],
+      "dates": "2023 – 2025",
+      "source": "Resume-Kiewit.pdf"
+    },
+    {
+      "id": "84cf2a34-5132-4a60-9ee6-8f44534234ee",
+      "name": "AeroDesign",
+      "description": "Designed and analyzed electrical subsystems for RC aircraft, including propulsion and avionics systems. Developed a MATLAB ODE solver to optimize takeoff distance and payload constraints.",
+      "skills": [
+        "LTSpice",
+        "MATLAB",
+        "Wiring"
+      ],
+      "dates": "Sept. 2025 – Present",
+      "source": "Tech Resume.pdf"
+    },
+    {
+      "id": "143d95b7-dbef-4efa-a0f3-c74401fd6939",
+      "name": "UAARG",
+      "description": "Developed Python and C++ algorithms for UAV image processing, focusing on object detection and tracking. Built data pipelines to integrate aerial imagery with GPS telemetry.",
+      "skills": [
+        "Python",
+        "C++",
+        "Computer Vision"
+      ],
+      "dates": "Dec. 2024 – Sept. 2025",
+      "source": "Tech Resume.pdf"
+    }
+  ],
+  "work": [
+    {
+      "id": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+      "company": "",
+      "title": "Lifeguard",
+      "description": "",
+      "skills": [
+        "Communication",
+        "Leadership",
+        "Safety"
+      ],
+      "dates": "",
+      "source": "manual"
+    },
+    {
+      "id": "daee6536-d16a-4ed2-a769-6422480cb00f",
+      "company": "University of Alberta",
+      "title": "Electrical Engineering Club Executive",
+      "description": "Planned and coordinated club meetings, technical workshops, and student networking events; collaborated with the executive team to promote engagement.",
+      "skills": [
+        "Leadership",
+        "Communication",
+        "Event Planning"
+      ],
+      "dates": "September 2025-Current",
+      "source": "Brayden UAlberta Resume.pdf"
+    },
+    {
+      "id": "8553a0c1-56df-4621-abfc-d2f4f2b0e14e",
+      "company": "City of Surrey/Tides Out",
+      "title": "Lifeguard (RSLI) and Swim Instructor",
+      "description": "Supervised lifeguards, instructed swimming lessons, and maintained chemical, water quality, and filtration systems.",
+      "skills": [
+        "Leadership",
+        "Communication",
+        "Safety Regulations",
+        "Safety Regulation"
+      ],
+      "dates": "February 2024-August 2025",
+      "source": "Brayden UAlberta Resume.pdf"
+    },
+    {
+      "id": "8076739e-505e-4621-8f32-e72f0257e85b",
+      "company": "City of Surrey & Tides Out",
+      "title": "Lifeguard & Swim Instructor (RSLI)",
+      "description": "Supervised aquatic facilities and led lifeguards; maintained pool chemical systems and completed daily operational safety checks.",
+      "skills": [
+        "Leadership",
+        "Communication"
+      ],
+      "dates": "Feb. 2024 – Present",
+      "source": "Brayden_s_Resume_Code.pdf"
+    },
+    {
+      "id": "43f10715-0e1e-4fef-af6f-648dcf5f8107",
+      "company": "Westwood Plateau Golf Course",
+      "title": "Groundskeeper / Equipment Operator",
+      "description": "Operated heavy equipment including Ventrac tractors, Workman vehicles, and Sand Pros; performed daily course preparation and maintenance.",
+      "skills": [
+        "Equipment Operation",
+        "Communication"
+      ],
+      "dates": "May 2022 – Aug. 2024",
+      "source": "Coding_ResumeV2.pdf"
+    },
+    {
+      "id": "56209d99-b550-4910-98cc-8f1eaba0acea",
+      "company": "Westwood Plateau",
+      "title": "Golf Course Groundskeeper",
+      "description": "Operated heavy industrial equipment, executed structured team activity lists, and coordinated with supervisors and team members.",
+      "skills": [
+        "Communication",
+        "Time Management",
+        "Reliability"
+      ],
+      "dates": "September 2025-Current",
+      "source": "Electrical Engineering Resume.pdf"
+    }
+  ],
+  "meta": {
+    "last_updated": "2026-07-17T23:20:23.860226+00:00"
+  }
+}

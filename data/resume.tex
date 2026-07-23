@@ -1,0 +1,47 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=0.75in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=*, nosep, topsep=2pt}
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\titlerule]
+
+\begin{document}
+
+% BEGIN_CONTACT
+{\LARGE \textbf{Your Name}} \\
+your.email@example.com \quad (555) 123-4567 \\
+% END_CONTACT
+
+\section{Skills}
+% BEGIN_SKILLS
+\textbf{Skills:} Python, C++, Embedded Systems
+% END_SKILLS
+
+\section{Projects}
+% BEGIN_PROJECTS
+\textbf{Sample Project} \hfill \textit{2024}
+\begin{itemize}
+  \item Built a sample project demonstrating LaTeX template filling.
+\end{itemize}
+% END_PROJECTS
+
+\section{Experience}
+% BEGIN_WORK
+\textbf{Sample Role} --- Sample Company \hfill \textit{Summer 2024}
+\begin{itemize}
+  \item Demonstrated work experience bullet formatting.
+\end{itemize}
+% END_WORK
+
+\section{Education}
+% BEGIN_EDUCATION
+\textbf{University Name} --- B.Sc. Engineering \hfill \textit{2022 -- 2026}
+% END_EDUCATION
+
+\end{document}

@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/.ingest_cache.json
+output/*.pdf
+output/*.tex
+output/*.json
+!output/.gitkeep
+*.aux
+*.log
+*.out

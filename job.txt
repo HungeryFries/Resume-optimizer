@@ -1,0 +1,21 @@
+﻿We're on the hunt for a motivated and talented Engineering Student in our Satellite Systems and Payloads department at our Sainte-Anne-de-Bellevue office. This is a 4 month mandate (with a possibility of 8 months) starting in September 2026.
+
+Overall the successful candidate would be treated similar to a new graduate joining our company, where tasks will be assigned relative to the level of schooling and experience achieved to date.
+
+The successful candidate will join the Systems Engineering team on one or two projects. The candidate will work in a project environment with schedules and budgets and under the supervision of an experienced engineer.
+
+Responsibilities:
+- Participate in the design of advanced digital payload architecture for satellite constellation systems
+- Development of tools and computer models for performance analysis of our communication payloads for NGSO missions
+- Requirements definition, project implementation, test phases, and R&D activities in support of payload design process improvement
+- Participate in the preparation of performance reports and presentations to various customers
+
+Experience And Skills Required:
+- Working towards a Bachelor's degree in Electrical Engineering, Physical Measurements or equivalent with three (3) years completed
+- Modeling of RF circuits or subsystems on Matlab, Simulink, Pathwave (SystemVue), etc.
+- Resourcefulness; Dynamic; Willingness to learn; Sense of initiative
+
+Desirable Skills:
+- Demonstrated academic performance (good GPA [above 3.0/4.0])
+- Some experience with Python, C, C++ would be an asset
+- Knowledge of Word, Excel, PowerPoint
