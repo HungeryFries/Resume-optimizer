@@ -267,6 +267,37 @@
       ],
       "dates": "Dec. 2024 – Sept. 2025",
       "source": "Tech Resume.pdf"
+    },
+    {
+      "id": "7c4e8a12-3b5d-4f6a-9e0c-1d2e3f4a5b6c",
+      "name": "AI Book Translator (PDF Translator)",
+      "description": "Built a local web app that translates PDF books between English and Chinese while preserving layout, images, and equations. Implemented chapter-based translation with Gemini and Ollama providers, pause/resume job tracking, OCR fallback, and automated PDF reflow and rebuild.",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "PyMuPDF",
+        "Gemini API",
+        "Ollama",
+        "OCR",
+        "pytest"
+      ],
+      "dates": "2025 – Present",
+      "source": "manual"
+    },
+    {
+      "id": "8d5f9b23-4c6e-5a7b-0f1d-2e3f4a5b6c7d",
+      "name": "Job Scraper",
+      "description": "Built a personal internship and co-op job hunter with a Flask dashboard. Aggregates listings from curated lists, open APIs, and company ATS boards; scores roles against a resume with TF-IDF cosine similarity; supports filtering, application tracking, and alumni LinkedIn outreach.",
+      "skills": [
+        "Python",
+        "Flask",
+        "SQLite",
+        "scikit-learn",
+        "BeautifulSoup",
+        "pdfplumber"
+      ],
+      "dates": "2025 – Present",
+      "source": "manual"
     }
   ],
   "work": [
@@ -349,6 +380,6 @@
     }
   ],
   "meta": {
-    "last_updated": "2026-07-17T23:20:23.860226+00:00"
+    "last_updated": "2026-08-20T05:15:00.000000+00:00"
   }
 }
